@@ -1,8 +1,8 @@
 # Penguin on the Night Shift at the Tiny Lighthouse
 
-![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg)
-![rank](https://make.fun/badge/funtoons/penguin-lighthouse-20261227-v1/rank.svg)
-![reward](https://make.fun/badge/funtoons/penguin-lighthouse-20261227-v1/reward.svg)
+[![make.fun · u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/funtoons/penguin-lighthouse-20261227-v1/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/funtoons/penguin-lighthouse-20261227-v1/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
 
 A stdlib-only Python program that draws one 1024x1024 picture: a sleepy
 penguin, nearly as tall as its tiny lighthouse, polishing the lamp glass
